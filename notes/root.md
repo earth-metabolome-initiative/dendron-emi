@@ -8,7 +8,7 @@ created: 1671985562294
 # Welcome to the Earth Metabolome Initiative Dendron notes
 
 Dendron is the knowledge management system we use in the EMI. We use it specifically to manage notes, lab-books and share ideas.
-If you want to know more about Dendron, have a look at this section [[dendron.md]].
+If you want to know more about Dendron, have a look at this section [[dendron]].
 
 # What is the Earth Metabolome Initiative ?
 
